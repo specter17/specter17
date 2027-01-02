@@ -1,120 +1,57 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm specter17</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,100:0f766e&height=190&section=header&text=Nikhilesh%20Sarode&fontSize=46&fontColor=ffffff&fontAlignY=38" alt="Nikhilesh Sarode" width="100%" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=00F5D4&center=true&vCenter=true&width=620&height=44&lines=CSE+student+at+VIT+Bhopal;Building+toward+cloud+and+DevOps;Full-stack+with+React+and+FastAPI;Hackathon+builder" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=620&height=44&lines=CSE+student+at+VIT+Bhopal;Building+toward+cloud+and+DevOps;Full-stack+with+React+and+FastAPI;Hackathon+builder" alt="Cycling tagline: CSE student at VIT Bhopal, building toward cloud and DevOps, full-stack with React and FastAPI, hackathon builder" />
-</picture>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<p>
-  <a href="https://www.linkedin.com/in/nikhilesh-sarode/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:sarodenikhilesh@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Projects</a>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=specter17"><img src="https://www.gitskins.com/api/section/stats?username=specter17&theme=github-dark&mode=dark" alt="specter17's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=specter17&theme=nightowl&hide_border=true&cache_seconds=86400" alt="specter17's GitHub Streak" width="49%" />
 </p>
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=specter17&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=specter17&theme=github-dark&mode=dark" alt="specter17's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=specter17&theme=github-dark&mode=dark" alt="specter17's Activity Graph" />
+</p>
 
-## About
+## 🛠️ Languages & Tools
 
-I'm Nikhilesh, a CSE student at VIT Bhopal (Cloud Computing & Automation) heading toward a career in cloud and DevOps. I learn by building: hackathon projects, an ESP32 weather station for farmers, and a fleet-management system for my university. Right now I'm pairing full-stack work in React and FastAPI with AWS, Kubernetes and Terraform, so what I build is also something I can deploy and run.
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-## Featured projects
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/specter17/KrishiSetu">KrishiSetu</a></b><br/>
-      Smart-farming assistant for Indian farmers: CNN crop-disease detection from leaf images plus real-time local weather.<br/>
-      <sub>CNN · MobileNetV2 · weather APIs</sub><br/>
-      <img src="https://skillicons.dev/icons?i=html" height="32" alt="HTML" />
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/specter17/InterviewGen">InterviewGen</a></b><br/>
-      AI-driven interview intelligence tailored to your own resume.<br/>
-      <sub>&nbsp;</sub><br/>
-      <img src="https://skillicons.dev/icons?i=ts" height="32" alt="TypeScript" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>AgriSense</b> <code>in progress</code><br/>
-      ESP32 weather station (soil moisture, rain, temperature, humidity) feeding a farmer dashboard with Telegram and WhatsApp alerts.<br/>
-      <sub>ESP32 · TimescaleDB</sub><br/>
-      <img src="https://skillicons.dev/icons?i=arduino,react,py,postgres" height="32" alt="Arduino, React, Python, PostgreSQL" /><br/>
-      <!-- TODO: replace the line below with [Repo](URL) or delete it if the repo is private -->
-      TODO: add repo link
-    </td>
-    <td width="50%" valign="top">
-      <b>FleetDesk</b> <code>in progress</code><br/>
-      Fleet management for a university's cars, buses and hired vehicles: inventory, insurance, servicing, fuel and gate logs, built for non-technical staff.<br/>
-      <sub>&nbsp;</sub><br/>
-      <img src="https://skillicons.dev/icons?i=react,vite,fastapi,postgres,docker" height="32" alt="React, Vite, FastAPI, PostgreSQL, Docker" /><br/>
-      <!-- TODO: replace the line below with [Repo](URL) or delete it if the repo is private -->
-      TODO: add repo link
-    </td>
-  </tr>
-</table>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-More on my [repositories tab](https://github.com/specter17?tab=repositories).
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-## Now
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-- **Building:** FleetDesk (campus fleet management) and AgriSense (ESP32 + farmer dashboard)
-- **Learning:** AWS, Kubernetes, Terraform
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-## Stack
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp" height="36" alt="JavaScript, TypeScript, Python, Java, C++" /></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,vite,html,css,bootstrap" height="36" alt="React, Vite, HTML, CSS, Bootstrap" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend, data, IoT</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,arduino" height="36" alt="Node.js, Express, FastAPI, PostgreSQL, Arduino" /></td>
-  </tr>
-  <tr>
-    <td><b>Tooling</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,git,github" height="36" alt="Docker, Git, GitHub" /></td>
-  </tr>
-</table>
-
-## Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=specter17&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=specter17&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=specter17&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/specter17/specter17/main/profile-summary-card-output/github_dark/3-stats.svg" />
-  <img src="https://raw.githubusercontent.com/specter17/specter17/main/profile-summary-card-output/github/3-stats.svg" alt="GitHub stats card: commits, pull requests, issues and stars" width="400" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=specter17&hide_border=true&background=00000000&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9CA3AF" />
-  <img src="https://streak-stats.demolab.com?user=specter17&hide_border=true&ring=0F766E&fire=0F766E&currStreakLabel=0F766E" alt="GitHub contribution streak card" width="400" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/specter17/specter17/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/specter17/specter17/output/github-contribution-grid-snake.svg" alt="Snake animation eating my GitHub contribution graph" width="100%" />
-</picture>
-
+  <!---->
 </div>
 
-## Also
-
-- Co-Lead, Creative Team at [Stats-o-Locked](https://statsolocked.web.app/), a VIT Bhopal student club
-- Certificates: Programming in Java · Introduction to Internet of Things
-
-## Let's connect
-
-<a href="https://www.linkedin.com/in/nikhilesh-sarode/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>
-&nbsp;
-<a href="mailto:sarodenikhilesh@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>
-&nbsp;
-<a href="https://github.com/specter17"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" /></a>
-
-<sub>sarodenikhilesh@gmail.com</sub>
+<p align="center"><sub>specter17 · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=specter17">GitSkins</a></sub></p>
